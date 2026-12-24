@@ -2,7 +2,7 @@
 
 - Flat design chibi, kepala bulat besar, badan kapsul pendek lebar.
 - Outline hitam tebal langsung ke sepatu, pinggir bersih tanpa garis putih.
-- Tanpa hidung, mata besar simetris, mulut kecil di tengah wajah.
+- Hidung mungil boleh ada bila desain tokohnya begitu, jangan dihapus dan jangan dibesarkan, mata besar simetris, mulut kecil di tengah wajah.
 - Warna datar bersih, proporsi sama persis antar pose.
 - Tanpa background, tanpa bayangan buletan, tanpa tulisan, tanpa label.
 - Telinga utuh, tangan bulat polos tanpa jari, kaki napak.
