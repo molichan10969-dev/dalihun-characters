@@ -16,8 +16,8 @@ Udin Muda adalah petani muda tanpa kumis, kaos belang teal-putih. Juragan Udin i
 Buat tokoh ini sama persis bentuk, warna, outline hitam tebal, dan proporsi seperti file acuan di folder ini, jangan ganti gaya. Flat design chibi, kepala besar membulat, badan kapsul pendek, mata besar oval putih simetris, mulut kecil di bawah kumis, tangan bulat rapat tidak melebihi bahu, kaki sangat pendek menyambung ke sepatu, outline hitam tebal sama seperti Dalihun/Pak RT langsung ke sepatu, PNG transparan, full body utuh, tanpa background, tanpa bayangan buletan, tanpa tulisan, tanpa tokoh lain. Bicara tidak menunjuk orang.
 
 ## File pose
-depan.png, bicara.png, senang.png, kaget.png, jalan.png, tangan-pinggang.png, bicara-sopan.png
+depan.png, samping.png, belakang.png, senang.png, kaget.png, kesal.png, bicara.png, jalan.png, menunjuk.png (menunjuk objek/lokasi saja, bukan orang), tangan-pinggang.png, bicara-sopan.png. File alias pola lama: udin-depan-full.png, udin-bicara.png, udin-bicara-sopan.png, udin-senang.png, udin-kaget.png, udin-jalan.png, udin-tangan-pinggang.png, udin-samping.png, udin-belakang.png, udin-kesal.png, udin-menunjuk.png
 Design acuan: design-juragan-udin-rambut-klimis.jpg
 
-## Kekurangan pose (belum ada, jangan dikarang dari pose lain)
-samping.png, belakang.png, kesal.png, menunjuk.png belum ada. Pose memegang HP, melambai, bersedekap, dan kedip juga belum ada.
+## Kelengkapan pose
+10 pose standar lengkap (2026-12-24): samping, belakang, kesal, dan menunjuk objek dilengkapi menyamai design rambut klimis pinggir putih, warna sama persis, outline sama tebal Dalihun/Pak RT. Pose memegang HP, melambai, bersedekap, dan kedip belum ada.
